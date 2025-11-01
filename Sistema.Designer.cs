@@ -1,4 +1,4 @@
-﻿namespace Trabalho
+﻿namespace TrabalhoGgM
 {
     partial class Sistema
     {
@@ -68,12 +68,12 @@
             mnuArquivo.DropDownItems.AddRange(new ToolStripItem[] { mnuArquivoSair });
             mnuArquivo.Name = "mnuArquivo";
             mnuArquivo.Size = new Size(75, 24);
-            mnuArquivo.Text = "Arquivo";
+            mnuArquivo.Text = "&Arquivo";
             // 
             // mnuArquivoSair
             // 
             mnuArquivoSair.Name = "mnuArquivoSair";
-            mnuArquivoSair.Size = new Size(117, 26);
+            mnuArquivoSair.Size = new Size(224, 26);
             mnuArquivoSair.Text = "Sair";
             mnuArquivoSair.Click += mnuArquivoSair_Click;
             // 
@@ -82,12 +82,12 @@
             mnuCadastro.DropDownItems.AddRange(new ToolStripItem[] { mnuCadastroUsuario });
             mnuCadastro.Name = "mnuCadastro";
             mnuCadastro.Size = new Size(82, 24);
-            mnuCadastro.Text = "Cadastro";
+            mnuCadastro.Text = "&Cadastro";
             // 
             // mnuCadastroUsuario
             // 
             mnuCadastroUsuario.Name = "mnuCadastroUsuario";
-            mnuCadastroUsuario.Size = new Size(142, 26);
+            mnuCadastroUsuario.Size = new Size(224, 26);
             mnuCadastroUsuario.Text = "Usuário";
             mnuCadastroUsuario.Click += mnuCadastroUsuario_Click;
             // 
@@ -96,12 +96,12 @@
             mnuRelatorio.DropDownItems.AddRange(new ToolStripItem[] { mnuRelatorioUsuario });
             mnuRelatorio.Name = "mnuRelatorio";
             mnuRelatorio.Size = new Size(84, 24);
-            mnuRelatorio.Text = "Relatório";
+            mnuRelatorio.Text = "&Relatório";
             // 
             // mnuRelatorioUsuario
             // 
             mnuRelatorioUsuario.Name = "mnuRelatorioUsuario";
-            mnuRelatorioUsuario.Size = new Size(148, 26);
+            mnuRelatorioUsuario.Size = new Size(224, 26);
             mnuRelatorioUsuario.Text = "Usuários";
             mnuRelatorioUsuario.Click += mnuRelatorioUsuario_Click;
             // 
@@ -110,13 +110,13 @@
             mnuAjuda.DropDownItems.AddRange(new ToolStripItem[] { mnuAjudaSobre });
             mnuAjuda.Name = "mnuAjuda";
             mnuAjuda.Size = new Size(62, 24);
-            mnuAjuda.Text = "Ajuda";
+            mnuAjuda.Text = "A&juda";
             // 
             // mnuAjudaSobre
             // 
             mnuAjudaSobre.DropDownItems.AddRange(new ToolStripItem[] { versão10ToolStripMenuItem, versão10ToolStripMenuItem1, desenvolvidoPorGabrielLucasEGiovanaMirandaToolStripMenuItem, desenvolvidoEm202510ToolStripMenuItem, contatoToolStripMenuItem, glrjalunoifnmgedubrToolStripMenuItem, gma12balunoifnmgedubrToolStripMenuItem, todosOsDireitosReservadosToolStripMenuItem });
             mnuAjudaSobre.Name = "mnuAjudaSobre";
-            mnuAjudaSobre.Size = new Size(131, 26);
+            mnuAjudaSobre.Size = new Size(224, 26);
             mnuAjudaSobre.Text = "Sobre";
             mnuAjudaSobre.Click += mnuAjudaSobre_Click;
             // 

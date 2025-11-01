@@ -1,4 +1,4 @@
-﻿namespace Trabalho
+﻿namespace TrabalhoGgM
 {
     partial class FormRelatorioUsuarios
     {
@@ -41,14 +41,14 @@
             lstUsuarios.Location = new Point(12, 8);
             lstUsuarios.Margin = new Padding(3, 4, 3, 4);
             lstUsuarios.Name = "lstUsuarios";
-            lstUsuarios.Size = new Size(906, 574);
+            lstUsuarios.Size = new Size(710, 384);
             lstUsuarios.TabIndex = 0;
             // 
             // FormRelatorioUsuarios
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(930, 613);
+            ClientSize = new Size(734, 429);
             Controls.Add(lstUsuarios);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 4, 3, 4);

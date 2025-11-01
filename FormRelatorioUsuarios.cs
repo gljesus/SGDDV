@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Microsoft.EntityFrameworkCore;
 
-namespace Trabalho
+namespace TrabalhoGgM
 {
     public partial class FormRelatorioUsuarios : Form
     {

@@ -1,4 +1,4 @@
-﻿namespace Trabalho
+﻿namespace TrabalhoGgM
 {
     partial class CadastroUsuario
     {
@@ -69,30 +69,32 @@
             panel1.Location = new Point(12, 13);
             panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(378, 387);
+            panel1.Size = new Size(388, 398);
             panel1.TabIndex = 0;
             // 
             // lblErro
             // 
             lblErro.AutoSize = true;
             lblErro.ForeColor = Color.Red;
-            lblErro.Location = new Point(164, 291);
+            lblErro.Location = new Point(154, 290);
             lblErro.Name = "lblErro";
             lblErro.Size = new Size(195, 20);
             lblErro.TabIndex = 19;
             lblErro.Text = "Os campos são obrigatórios";
             lblErro.Visible = false;
+            lblErro.Click += lblErro_Click;
             // 
             // lblAlertaUsuario
             // 
             lblAlertaUsuario.AutoSize = true;
             lblAlertaUsuario.ForeColor = Color.Red;
-            lblAlertaUsuario.Location = new Point(182, 11);
+            lblAlertaUsuario.Location = new Point(154, 291);
             lblAlertaUsuario.Name = "lblAlertaUsuario";
-            lblAlertaUsuario.Size = new Size(177, 20);
+            lblAlertaUsuario.Size = new Size(205, 20);
             lblAlertaUsuario.TabIndex = 18;
-            lblAlertaUsuario.Text = "Nome de Usuário em uso";
+            lblAlertaUsuario.Text = "Nome de usuário já existente.";
             lblAlertaUsuario.Visible = false;
+            lblAlertaUsuario.Click += lblAlertaUsuario_Click;
             // 
             // txtEmail
             // 
@@ -101,6 +103,7 @@
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(341, 27);
             txtEmail.TabIndex = 17;
+            txtEmail.TextChanged += txtNomeUsuario_TextChanged;
             txtEmail.KeyUp += txtEmail_KeyUp;
             // 
             // txtNome
@@ -110,6 +113,7 @@
             txtNome.Name = "txtNome";
             txtNome.Size = new Size(341, 27);
             txtNome.TabIndex = 16;
+            txtNome.TextChanged += txtNomeUsuario_TextChanged;
             txtNome.KeyUp += txtNome_KeyUp;
             // 
             // txtSenha
@@ -119,6 +123,7 @@
             txtSenha.Name = "txtSenha";
             txtSenha.Size = new Size(341, 27);
             txtSenha.TabIndex = 15;
+            txtSenha.TextChanged += txtNomeUsuario_TextChanged;
             txtSenha.KeyUp += txtSenha_KeyUp;
             // 
             // txtNomeUsuario
@@ -128,6 +133,7 @@
             txtNomeUsuario.Name = "txtNomeUsuario";
             txtNomeUsuario.Size = new Size(341, 27);
             txtNomeUsuario.TabIndex = 14;
+            txtNomeUsuario.TextChanged += txtNomeUsuario_TextChanged;
             txtNomeUsuario.KeyUp += txtNomeUsuario_KeyUp;
             // 
             // lblUsuarioSalvo
@@ -151,6 +157,7 @@
             mskTelefone.Name = "mskTelefone";
             mskTelefone.Size = new Size(341, 27);
             mskTelefone.TabIndex = 12;
+            mskTelefone.TextChanged += txtNomeUsuario_TextChanged;
             mskTelefone.KeyUp += msktelefone_KeyUp;
             // 
             // btnSalvarUsuario
@@ -233,10 +240,11 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(402, 416);
+            ClientSize = new Size(401, 413);
             Controls.Add(panel1);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 4, 3, 4);
+            MaximizeBox = false;
             Name = "CadastroUsuario";
             Text = "CadastroUsuario";
             panel1.ResumeLayout(false);

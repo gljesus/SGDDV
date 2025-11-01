@@ -1,4 +1,4 @@
-namespace Trabalho
+namespace TrabalhoGgM
 {
     public partial class Login : Form
     {

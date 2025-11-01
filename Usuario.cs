@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Trabalho
+namespace TrabalhoGgM
 {
   public class Usuario
     {

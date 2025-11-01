@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Trabalho
+namespace TrabalhoGgM
 {
     public partial class Sistema : Form
     {

@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Trabalho
+namespace TrabalhoGgM
 {
     public partial class CadastroUsuario : Form
     {
@@ -84,6 +84,7 @@ namespace Trabalho
                 string.IsNullOrWhiteSpace(txtNomeUsuario.Text) ||
                 string.IsNullOrWhiteSpace(txtSenha.Text))
             {
+                lblErro.Text = "Os campos são obrigatórios.";
                 // Se algum campo estiver vazio, mostra o erro e para a execução
                 lblErro.Visible = true;
                 return; // Sai do método; não salva
@@ -92,7 +93,7 @@ namespace Trabalho
             if (UsuarioRepository.UsuarioExiste(txtNomeUsuario.Text))
             {
                 // Mostra o erro de usuário existente e para
-                lblErro.Text = "Este nome de usuário já está em uso."; // A mensagem que você queria
+                lblErro.Text = "Nome de usuário já existente."; // A mensagem que você queria
                 lblErro.Visible = true;
                 txtNomeUsuario.Focus(); // Foca no campo problemático
                 txtNomeUsuario.SelectAll();
@@ -127,6 +128,26 @@ namespace Trabalho
 
             }
         }
+
+        private void txtNomeUsuario_TextChanged(object sender, EventArgs e)
+        {
+            {
+                if (lblErro.Visible)
+                {
+                    lblErro.Visible = false;
+                }
+            }
+        }
+
+        private void lblAlertaUsuario_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblErro_Click(object sender, EventArgs e)
+        {
+
+        }
     }
-    }
+}
 

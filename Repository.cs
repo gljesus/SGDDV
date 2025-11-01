@@ -2,12 +2,12 @@
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
 
-namespace Trabalho
+namespace TrabalhoGgM
 {
     public class Repository : DbContext
 
     {
-        private static readonly String _connectionParams = @"server=127.0.0.1;port=3307;uid=root;pwd=;database=trabalho";
+        private static readonly String _connectionParams = @"server=127.0.0.1;port=3307;uid=root;pwd=;database=trabalhoggm";
 
          public DbSet<Usuario> Usuarios { get; set; }
       
@@ -28,6 +28,7 @@ namespace Trabalho
                 {
                     Nome = "Admin",
                     Email = "admin@gmail.com",
+                    Telefone = "(31) 9 999999999",
                     Credencial = credencialPadrao
                 };
 
