@@ -33,5 +33,24 @@ namespace Trabalho
                 throw;
             }
         }
+        public static bool UsuarioExiste(string nomeUsuario)
+        {
+            try
+            {
+                using (Repository dbContext = new Repository())
+                {
+                    
+                    string nomeUsuarioLower = nomeUsuario.ToLower();
+
+        
+                    return dbContext.Usuarios
+                                  .Any(u => u.Credencial.Nome.ToLower() == nomeUsuarioLower);
+                }
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
     }
 }

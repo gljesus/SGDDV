@@ -52,6 +52,7 @@
             Controls.Add(lstUsuarios);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 4, 3, 4);
+            MaximizeBox = false;
             Name = "FormRelatorioUsuarios";
             Text = "FormRelatorioUsuarios";
             ResumeLayout(false);

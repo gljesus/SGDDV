@@ -30,6 +30,8 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CadastroUsuario));
             panel1 = new Panel();
+            lblErro = new Label();
+            lblAlertaUsuario = new Label();
             txtEmail = new TextBox();
             txtNome = new TextBox();
             txtSenha = new TextBox();
@@ -49,6 +51,8 @@
             // panel1
             // 
             panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            panel1.Controls.Add(lblErro);
+            panel1.Controls.Add(lblAlertaUsuario);
             panel1.Controls.Add(txtEmail);
             panel1.Controls.Add(txtNome);
             panel1.Controls.Add(txtSenha);
@@ -67,6 +71,28 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(378, 387);
             panel1.TabIndex = 0;
+            // 
+            // lblErro
+            // 
+            lblErro.AutoSize = true;
+            lblErro.ForeColor = Color.Red;
+            lblErro.Location = new Point(164, 291);
+            lblErro.Name = "lblErro";
+            lblErro.Size = new Size(195, 20);
+            lblErro.TabIndex = 19;
+            lblErro.Text = "Os campos são obrigatórios";
+            lblErro.Visible = false;
+            // 
+            // lblAlertaUsuario
+            // 
+            lblAlertaUsuario.AutoSize = true;
+            lblAlertaUsuario.ForeColor = Color.Red;
+            lblAlertaUsuario.Location = new Point(182, 11);
+            lblAlertaUsuario.Name = "lblAlertaUsuario";
+            lblAlertaUsuario.Size = new Size(177, 20);
+            lblAlertaUsuario.TabIndex = 18;
+            lblAlertaUsuario.Text = "Nome de Usuário em uso";
+            lblAlertaUsuario.Visible = false;
             // 
             // txtEmail
             // 
@@ -88,7 +114,7 @@
             // 
             // txtSenha
             // 
-            txtSenha.Location = new Point(18, 200);
+            txtSenha.Location = new Point(18, 255);
             txtSenha.Margin = new Padding(3, 4, 3, 4);
             txtSenha.Name = "txtSenha";
             txtSenha.Size = new Size(341, 27);
@@ -97,7 +123,7 @@
             // 
             // txtNomeUsuario
             // 
-            txtNomeUsuario.Location = new Point(18, 255);
+            txtNomeUsuario.Location = new Point(18, 200);
             txtNomeUsuario.Margin = new Padding(3, 4, 3, 4);
             txtNomeUsuario.Name = "txtNomeUsuario";
             txtNomeUsuario.Size = new Size(341, 27);
@@ -234,5 +260,7 @@
         private TextBox txtSenha;
         private TextBox txtNomeUsuario;
         private MaskedTextBox mskTelefone;
+        private Label lblAlertaUsuario;
+        private Label lblErro;
     }
 }
