@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 using System.Security.Cryptography;
 using System.Text;
 
-namespace TrabalhoGgM
+namespace Trabalho
 {
     public class Credencial
     {
@@ -14,11 +14,15 @@ namespace TrabalhoGgM
 
         public const String SALT = "1FnM6_";
         public bool Gerente { get; set; }
+        public bool Vendedor { get; set; }       
+        public bool OperadorCaixa { get; set; }  
 
         [Required]
         public String Nome { get; set; }
 
         public Usuario Usuario { get; set; }
+
+        public Perfil Perfil { get; set; }
 
         private String _senha;
 

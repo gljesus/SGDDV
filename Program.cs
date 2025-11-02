@@ -1,4 +1,4 @@
-namespace TrabalhoGgM
+namespace Trabalho
 {
     internal static class Program
     {

@@ -1,4 +1,4 @@
-﻿namespace TrabalhoGgM
+﻿namespace Trabalho
 {
     partial class Login
     {
@@ -55,7 +55,7 @@
             panel1.Location = new Point(3, -3);
             panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(312, 237);
+            panel1.Size = new Size(315, 220);
             panel1.TabIndex = 0;
             // 
             // lblLogin
@@ -74,7 +74,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 10F);
             label1.ForeColor = SystemColors.AppWorkspace;
-            label1.Location = new Point(139, 281);
+            label1.Location = new Point(231, 31);
             label1.Name = "label1";
             label1.Size = new Size(50, 23);
             label1.TabIndex = 6;
@@ -88,7 +88,7 @@
             lblAviso.BackColor = Color.MidnightBlue;
             lblAviso.Font = new Font("Arial Rounded MT Bold", 8F);
             lblAviso.ForeColor = Color.DeepSkyBlue;
-            lblAviso.Location = new Point(22, 204);
+            lblAviso.Location = new Point(22, 199);
             lblAviso.Name = "lblAviso";
             lblAviso.Size = new Size(190, 16);
             lblAviso.TabIndex = 5;
@@ -98,7 +98,7 @@
             // txtSenha
             // 
             txtSenha.Font = new Font("Segoe UI", 9F);
-            txtSenha.Location = new Point(22, 173);
+            txtSenha.Location = new Point(22, 158);
             txtSenha.Margin = new Padding(3, 4, 3, 4);
             txtSenha.Name = "txtSenha";
             txtSenha.PasswordChar = '•';
@@ -119,7 +119,7 @@
             // 
             lblSenha.AutoSize = true;
             lblSenha.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblSenha.Location = new Point(22, 141);
+            lblSenha.Location = new Point(22, 126);
             lblSenha.Name = "lblSenha";
             lblSenha.Size = new Size(69, 28);
             lblSenha.TabIndex = 1;
@@ -140,14 +140,17 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(327, 247);
+            ClientSize = new Size(330, 230);
             Controls.Add(panel1);
             ForeColor = SystemColors.AppWorkspace;
+            FormBorderStyle = FormBorderStyle.FixedDialog;
             Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 4, 3, 4);
             MaximizeBox = false;
             Name = "Login";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
+            VisibleChanged += Login_VisibleChanged_1;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ResumeLayout(false);
